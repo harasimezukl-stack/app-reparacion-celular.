@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>97% Celulares</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="font-family: Arial; text-align: center; padding: 20px;">
+
+  <h1>📱 97% Celulares</h1>
+  <h3>Servicio técnico en Apóstoles</h3>
+
+  <p>Reparación rápida y confiable</p>
+
+  <h2>Servicios</h2>
+
+  <p>✔ Cambio de módulo - Desde $45.000</p>
+  <p>✔ Cambio de batería - Desde $28.000</p>
+  <p>✔ Pin de carga - Desde $20.000</p>
+  <p>✔ Limpieza y optimización - Desde $12.000</p>
+
+  <br>
+
+  <a href="https://wa.me/543755245045?text=Hola%20quiero%20un%20presupuesto%20para%20reparaci%C3%B3n%20de%20celular">
+    <button style="padding:15px; font-size:18px; background:green; color:white;">
+      📲 Pedir presupuesto por WhatsApp
+    </button>
+  </a>
+
+</body>
+</html>
